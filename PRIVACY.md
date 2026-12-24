@@ -8,6 +8,8 @@ Each computer stores a separate session in macOS Keychain or Windows Credential 
 
 The desktop contacts the account service to share the daily auto-start allowance. It sends a random run identifier, reservation and confirmation requests, controlled time and whether the daily override was used. This lets the service count a run once even if a message is retried. The service stores timing information and clears these records in its hourly cleanup after the 48-hour retry period following the reservation expiry or last billed day. Pending receipts may be queued locally for retry. The account and public passkey information are retained so you can return.
 
+The account service records when new accounts are created. The AutoLit administrator can see display names, an account reference, signup dates when available, time zones, and each account’s automatic run count, assisted time and allowance used today. The dashboard uses the same daily reset time as your account.
+
 Cloudflare hosts the service and processes connection information, including IP addresses used for rate limiting. Do not share passkeys, session tokens, or sign-in links in support requests.
 
 ## Chrome helper and gameplay
